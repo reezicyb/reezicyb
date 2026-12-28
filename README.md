@@ -33,6 +33,8 @@
   <img width="12" />
   <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" height="60" alt="React logo" /></a>
   <img width="12" />
+  <a href="https://vite.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" height="60" alt="Vite logo" /></a>
+  <img width="12" />
   <a href="https://www.figma.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" height="60" alt="Figma logo" /></a>
   <img width="12" />
   <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" height="60" alt="Git logo" /></a>
